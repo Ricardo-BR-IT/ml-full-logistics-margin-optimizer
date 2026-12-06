@@ -1,0 +1,27 @@
+{
+  "slug": "ml-full-logistics-margin-optimizer",
+  "name": "ML-Full-Logistics-Margin-Optimizer",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Logistics & Profitability",
+  "pitch_summary": "Automates the real-time reconciliation of Mercado Envios Full storage fees and shipping subsidies against net product margins to prevent hidden losses on low-ticket items. It dynamically adjusts price floors based on the exact variable cost of the 'Full' fulfillment fee vs. 'Classic' self-shipping.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_net_margin_per_sku",
+    "sync_fulfillment_cost_audit",
+    "update_repricing_floor_limit"
+  ],
+  "sample_payload": {
+    "sku_id": "TECH-9928-BLK",
+    "sale_price": 129.9,
+    "shipping_mode": "me2",
+    "fulfillment_fee": 14.5,
+    "tax_regime": "simples_nacional",
+    "is_free_shipping_enabled": true
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/7sY6oJ1RL3lU2pSgUH9N008"
+}
